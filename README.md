@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Shivam Narayan Saidane!
 
-🎓 Final Year Computer Science Engineering Student  
+🎓 Full Stack AI Engineer 
 💻 Passionate about Full-Stack Development | Backend Engineering | AI & ML  
 🚀 Building projects that solve real-world problems  
 📍 Currently in Pune, Maharashtra
